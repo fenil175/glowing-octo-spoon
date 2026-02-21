@@ -10,7 +10,7 @@ The website needs to include:
 
 I need to generate HTML, CSS, and a bit of JavaScript to create a responsive, single-page website.
 
-**Structure:**
+**Structure:** 
 *   **Header**: Restaurant Name, Navigation (Home, Menu, About, Contact).
 *   **Hero Section**: Attractive background image, Welcome message, "Order Now" or "View Menu" CTA.
 *   **About Section**: Description of the restaurant, history, specialty.
